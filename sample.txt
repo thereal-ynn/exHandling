@@ -1,0 +1,5 @@
+Hello! This is a sample text file for testing.
+Python file handling is both powerful and easy to use.
+Error handling makes our programs more robust and user-friendly.
+This is the fourth line of our sample text.
+And this is the fifth and final line for demonstration.
